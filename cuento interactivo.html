@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>El Dragón y la Llave Estelar</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  font-size: 22px;
+  line-height: 1.6;
+  padding: 20px;
+  background-color: #f4f9ff;
+}
+.sonido {
+  color: #0077cc;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.sonido:hover {
+  color: #005599;
+}
+h2 {
+  text-align: center;
+  color: #cc6600;
+}
+</style>
+</head>
+<body>
+
+<h2>🌌 El Dragón y la Llave Estelar 🌌</h2>
+
+<p>Había una vez un niño llamado <b>Ariel</b> que vivía en un pueblo tranquilo. Esa noche, el cielo estaba oscuro y lleno de <span class="sonido" onclick="sonar('estrellas')">estrellas fugaces 🌠</span>.</p>
+
+<p>Ariel vio una <span class="sonido" onclick="sonar('estrellaCaida')">estrella caída 🌟</span> aterrizando cerca del bosque.</p>
+
+<p>Corrió hacia el bosque y escuchó un <span class="sonido" onclick="sonar('viento')">viento 🌬</span> que movía las hojas.</p>
+
+<p>Entre los árboles apareció un <span class="sonido" onclick="sonar('dragon')">dragón 🐉</span> enorme con escamas brillantes.</p>
+
+<p>El dragón abrió sus alas y lanzó un <span class="sonido" onclick="sonar('rugido')">RUGIDO 🔥</span> que hizo temblar el suelo.</p>
+
+<p>Ariel encontró una <span class="sonido" onclick="sonar('llave')">llave brillante 🔑</span> en el suelo.</p>
+
+<p>El dragón le explicó que la llave podía abrir la <span class="sonido" onclick="sonar('puerta')">Puerta del Cielo 🌌</span>, pero estaba bloqueada por la <span class="sonido" onclick="sonar('niebla')">niebla oscura 🌫</span>.</p>
+
+<p>Ariel levantó la llave y emitió una <span class="sonido" onclick="sonar('magia')">magia ✨</span> que iluminó todo.</p>
+
+<p>La niebla desapareció con un <span class="sonido" onclick="sonar('disolver')">puff 💨</span>.</p>
+
+<p>Finalmente, insertó la llave en la puerta y escuchó un <span class="sonido" onclick="sonar('click')">CLICK 🚪</span> mientras la puerta se abría.</p>
+
+<p>El cielo se llenó de <span class="sonido" onclick="sonar('musicaEstrellas')">música de estrellas 🎶</span> y Ariel vio cómo todas las estrellas danzaban.</p>
+
+<p>—¡Lo logramos! —dijo Ariel, mientras el dragón sonreía—. La verdadera magia está en el <span class="sonido" onclick="sonar('coraje')">coraje ❤️</span>.</p>
+
+<h3>FIN</h3>
+
+<!-- Audios en línea -->
+<audio id="estrellas" src="https://www.soundjay.com/nature/stars-01.mp3"></audio>
+<audio id="estrellaCaida" src="https://www.soundjay.com/misc/star-fall-01.mp3"></audio>
+<audio id="viento" src="https://www.soundjay.com/nature/wind-01.mp3"></audio>
+<audio id="dragon" src="https://www.soundjay.com/animal/dragon-roar-01.mp3"></audio>
+<audio id="rugido" src="https://www.soundjay.com/animal/lion-roar-01.mp3"></audio>
+<audio id="llave" src="https://www.soundjay.com/misc/key-01.mp3"></audio>
+<audio id="puerta" src="https://www.soundjay.com/mechanical/door-open-01.mp3"></audio>
+<audio id="niebla" src="https://www.soundjay.com/nature/fog-01.mp3"></audio>
+<audio id="magia" src="https://www.soundjay.com/misc/magic-chime-01.mp3"></audio>
+<audio id="disolver" src="https://www.soundjay.com/misc/whoosh-01.mp3"></audio>
+<audio id="click" src="https://www.soundjay.com/mechanical/click-01.mp3"></audio>
+<audio id="musicaEstrellas" src="https://www.soundjay.com/misc/magic-bell-01.mp3"></audio>
+<audio id="coraje" src="https://www.soundjay.com/misc/heartbeat-01.mp3"></audio>
+
+<script>
+function sonar(id) {
+  document.getElementById(id).play();
+}
+</script>
+
+</body>
+</html>
